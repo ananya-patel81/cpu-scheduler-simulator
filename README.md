@@ -86,7 +86,4 @@ Drop a new CSV into `workloads/` following the format above and run:
 ./scheduler_sim workloads/your_workload.csv 4
 ```
 
-## License
 
-MIT — feel free to fork and extend (e.g. add SJF, preemptive priority with
-aging, or multilevel feedback queues).
